@@ -1,0 +1,7 @@
+# robots.txt for The Beans Talk
+# Replace sitemap domain below with your live production HTTPS domain.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.thebeanstalkcafe-example.com/sitemap.xml

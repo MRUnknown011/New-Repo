@@ -1,0 +1,10 @@
+# Clean URLs for Netlify / Cloudflare Pages static hosting.
+# Each prerendered route serves its own SEO HTML file directly.
+/about               /about/index.html               200
+/menu                /menu/index.html                200
+/reviews             /reviews/index.html             200
+/locations           /locations/index.html           200
+/locations/baramati  /locations/baramati/index.html  200
+/locations/indapur   /locations/indapur/index.html   200
+/contact             /contact/index.html             200
+/*                   /404.html                       404
